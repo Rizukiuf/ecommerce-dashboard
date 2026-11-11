@@ -108,4 +108,4 @@ jupyter notebook notebook.ipynb
 
 ## Live Dashboard
 
-The link to the deployed dashboard is in `url.txt`.
+The dashboard is live at **[ecommerce-dashboard-rizukiuf.streamlit.app](https://ecommerce-dashboard-rizukiuf.streamlit.app)** (the same link is in `url.txt`).
